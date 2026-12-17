@@ -111,8 +111,8 @@ A second-hand marketplace connecting buyers and sellers through a modern web app
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Maks-man-9)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x)](https://x.com/officialmaksman)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/officialmaksinsight)
-[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@maks_insight)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram)](https://instagram.com/maksman57)
+[![TikTok](https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok)](https://www.tiktok.com/@maksman57)
 
 ---
 
